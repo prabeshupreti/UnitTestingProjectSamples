@@ -1,8 +1,10 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/CalculatorApp/CalculatorApp.csproj" />
-    <Project Path="src/StudentGradeManagement/StudentGradeManagement.csproj" />
     <Project Path="src/ShoppingCart/ShoppingCart.csproj" />
+    <Project Path="src/StudentGradeManagement/StudentGradeManagement.csproj" />
   </Folder>
-  <Folder Name="/UnitTests/" />
+  <Folder Name="/UnitTests/">
+    <Project Path="CalculatorApp.Tests/CalculatorApp.Tests.csproj" Id="2b11d18c-5cab-47ce-bbfc-3ee368fe0c84" />
+  </Folder>
 </Solution>
