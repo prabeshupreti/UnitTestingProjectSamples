@@ -20,12 +20,12 @@ The application classes are the units under test. `Program.cs` only handles cons
 
 ## 2. Create test projects
 
-Create one xUnit project for each application:
+Create one MSTest project for each application:
 
 ```bash
-dotnet new xunit -n CalculatorApp.Tests -o UnitTests/CalculatorApp.Tests --framework net10.0
-dotnet new xunit -n StudentGradeManagement.Tests -o UnitTests/StudentGradeManagement.Tests --framework net10.0
-dotnet new xunit -n ShoppingCart.Tests -o UnitTests/ShoppingCart.Tests --framework net10.0
+dotnet new mstest -n CalculatorApp.Tests -o UnitTests/CalculatorApp.Tests --framework net10.0
+dotnet new mstest -n StudentGradeManagement.Tests -o UnitTests/StudentGradeManagement.Tests --framework net10.0
+dotnet new mstest -n ShoppingCart.Tests -o UnitTests/ShoppingCart.Tests --framework net10.0
 ```
 
 Add a project reference from each test project to the application it tests:
@@ -44,7 +44,7 @@ dotnet sln UnitTestingSampleProjects.slnx add UnitTests/StudentGradeManagement.T
 dotnet sln UnitTestingSampleProjects.slnx add UnitTests/ShoppingCart.Tests/ShoppingCart.Tests.csproj --solution-folder UnitTests
 ```
 
-The xUnit template creates a sample test file. Replace its contents with tests written for the relevant application, or create separate test files for each production class. Do not put production code in the test projects.
+The MSTest template creates a sample test file. Replace its contents with tests written for the relevant application, or create separate test files for each production class. Do not put production code in the test projects.
 
 ## 3. Understand a unit test
 
@@ -54,16 +54,16 @@ Each test should follow three steps:
 2. Act: call one public method.
 3. Assert: verify the returned value, changed state, or expected exception.
 
-The xUnit template includes the `Fact` attribute. Common assertions include:
+MSTest test classes use the `[TestClass]` attribute, and individual test methods use `[TestMethod]`. Common MSTest assertions include:
 
 | Situation | Assertion |
 |---|---|
-| Exact value | `Assert.Equal` |
-| Boolean result | `Assert.True` or `Assert.False` |
-| Missing object | `Assert.Null` |
-| Existing object | `Assert.NotNull` |
-| Number of items | `Assert.Equal` with the collection count |
-| Expected exception | `Assert.Throws` |
+| Exact value | `Assert.AreEqual` |
+| Boolean result | `Assert.IsTrue` or `Assert.IsFalse` |
+| Missing object | `Assert.IsNull` |
+| Existing object | `Assert.IsNotNull` |
+| Number of items | `Assert.AreEqual` with the collection count |
+| Expected exception | `Assert.ThrowsException<T>` |
 
 Keep each test focused on one behavior. Test public business logic, not menu text, prompts, or `Console.WriteLine` output.
 

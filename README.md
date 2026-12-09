@@ -136,12 +136,12 @@ dotnet build src/CalculatorApp/CalculatorApp.csproj
 
 ## Creating unit test projects
 
-The repository does not include test projects. Students can create one test project per application. The following commands use xUnit and should be run from the solution root.
+The repository does not include test projects. Students can create one MSTest project per application. The following commands should be run from the solution root.
 
 Create the CalculatorApp test project:
 
 ```bash
-dotnet new xunit -n CalculatorApp.Tests -o UnitTests/CalculatorApp.Tests --framework net10.0
+dotnet new mstest -n CalculatorApp.Tests -o UnitTests/CalculatorApp.Tests --framework net10.0
 dotnet add UnitTests/CalculatorApp.Tests/CalculatorApp.Tests.csproj reference src/CalculatorApp/CalculatorApp.csproj
 dotnet sln UnitTestingSampleProjects.slnx add UnitTests/CalculatorApp.Tests/CalculatorApp.Tests.csproj --solution-folder UnitTests
 ```
@@ -149,7 +149,7 @@ dotnet sln UnitTestingSampleProjects.slnx add UnitTests/CalculatorApp.Tests/Calc
 Create the StudentGradeManagement test project:
 
 ```bash
-dotnet new xunit -n StudentGradeManagement.Tests -o UnitTests/StudentGradeManagement.Tests --framework net10.0
+dotnet new mstest -n StudentGradeManagement.Tests -o UnitTests/StudentGradeManagement.Tests --framework net10.0
 dotnet add UnitTests/StudentGradeManagement.Tests/StudentGradeManagement.Tests.csproj reference src/StudentGradeManagement/StudentGradeManagement.csproj
 dotnet sln UnitTestingSampleProjects.slnx add UnitTests/StudentGradeManagement.Tests/StudentGradeManagement.Tests.csproj --solution-folder UnitTests
 ```
@@ -157,7 +157,7 @@ dotnet sln UnitTestingSampleProjects.slnx add UnitTests/StudentGradeManagement.T
 Create the ShoppingCart test project:
 
 ```bash
-dotnet new xunit -n ShoppingCart.Tests -o UnitTests/ShoppingCart.Tests --framework net10.0
+dotnet new mstest -n ShoppingCart.Tests -o UnitTests/ShoppingCart.Tests --framework net10.0
 dotnet add UnitTests/ShoppingCart.Tests/ShoppingCart.Tests.csproj reference src/ShoppingCart/ShoppingCart.csproj
 dotnet sln UnitTestingSampleProjects.slnx add UnitTests/ShoppingCart.Tests/ShoppingCart.Tests.csproj --solution-folder UnitTests
 ```
