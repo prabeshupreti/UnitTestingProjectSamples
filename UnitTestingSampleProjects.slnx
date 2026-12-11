@@ -6,5 +6,6 @@
   </Folder>
   <Folder Name="/UnitTests/">
     <Project Path="CalculatorApp.Tests/CalculatorApp.Tests.csproj" Id="2b11d18c-5cab-47ce-bbfc-3ee368fe0c84" />
+    <Project Path="StudentGradeManagement.Tests/StudentGradeManagement.Tests.csproj" Id="3666921e-a6dd-4f4c-9184-c27bf4e7c3c9" />
   </Folder>
 </Solution>
